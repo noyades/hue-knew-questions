@@ -196,7 +196,7 @@ What effect makes a siren's pitch drop as it passes you? | The Doppler effect
 Which planet is known for its bright, wide rings? | Saturn
 Which planet is farthest from the Sun? | Neptune
 Which planet is nicknamed the Red Planet? | Mars
-What is the largest volcano in the solar system? | Olympus Mons
+What is the tallest volcano in the solar system? | Olympus Mons
 What is the largest moon in the solar system? | Ganymede
 Which dwarf planet lost its full planet status in 2006? | Pluto
 Between which two planets is the main asteroid belt? | Mars and Jupiter
@@ -464,3 +464,12 @@ What cold tomato soup comes from Andalusia? | Gazpacho
 What spicy fermented cabbage is a staple in Korea? | Kimchi
 What green paste is served with sushi? | Wasabi
 What Middle Eastern spread is made from ground sesame seeds? | Tahini
+
+# Corrections to built-in questions
+[yellow]
+- In which North Carolina town did the Wright brothers first fly?
+Near which North Carolina town did the Wright brothers make their first powered flight? | Kitty Hawk
+
+[brown]
+- Which two living mammals lay eggs?
+Which two kinds of living mammals lay eggs? | The platypus and the echidna
