@@ -1,6 +1,6 @@
 # Hue Knew question updates. The app downloads this file about once a week.
 #
-#   [color]              starts a section: blue, yellow, brown, pink, purple or orange
+#   [color]              starts a section: blue, yellow, green, pink, purple or orange
 #   Question? | Answer   adds a question; reuse an existing question's wording to correct its answer
 #   - Question?          withdraws a question
 #
@@ -12,7 +12,7 @@ What is the capital of Slovenia? | Ljubljana
 [yellow]
 Which Carthaginian war hero lost the Battle of Zama? | Hannibal
 
-[brown]
+[green]
 What element does the symbol W stand for? | Tungsten
 
 [pink]
@@ -166,7 +166,7 @@ Which British explorer reached Hawaii in 1778? | James Cook
 Who led the first expedition to reach the South Pole? | Roald Amundsen
 Who reached the summit of Everest with Edmund Hillary in 1953? | Tenzing Norgay
 
-[brown]
+[green]
 What element does the symbol Ag stand for? | Silver
 What element does the symbol Na stand for? | Sodium
 What element does the symbol Sn stand for? | Tin
@@ -470,6 +470,6 @@ What Middle Eastern spread is made from ground sesame seeds? | Tahini
 - In which North Carolina town did the Wright brothers first fly?
 Near which North Carolina town did the Wright brothers make their first powered flight? | Kitty Hawk
 
-[brown]
+[green]
 - Which two living mammals lay eggs?
 Which two kinds of living mammals lay eggs? | The platypus and the echidna
